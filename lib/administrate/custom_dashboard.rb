@@ -5,7 +5,6 @@ module Administrate
     class << self
       def resource_name(_opts)
         I18n.t("administrate.navigation.custom.#{named_resource.pluralize.downcase}")
-        # named_resource.pluralize.titleize
       end
 
       def resource(resource_name)
